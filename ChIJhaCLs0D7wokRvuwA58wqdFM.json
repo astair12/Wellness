@@ -1,0 +1,24 @@
+{
+  "name": "SOHA DAY SPA",
+  "website": "https://sohadayspa.com",
+  "address": {
+    "street": "480 Boulevard",
+    "city": "Garfield",
+    "state": "NJ",
+    "zip": "07026",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.6,
+    "count": 346
+  },
+  "categories": [
+    "Health & Wellness"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

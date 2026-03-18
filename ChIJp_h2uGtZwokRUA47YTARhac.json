@@ -1,0 +1,25 @@
+{
+  "name": "Manhattan IV Therapy",
+  "website": "https://manhattanivtherapy.com",
+  "address": {
+    "street": "492 6th Ave",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10011",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 294
+  },
+  "categories": [
+    "IV Therapy",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

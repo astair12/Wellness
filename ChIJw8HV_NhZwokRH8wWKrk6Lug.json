@@ -1,0 +1,26 @@
+{
+  "name": "Hoboken Wellness Spa",
+  "website": "https://hobokenmassagespa.zoca.com",
+  "address": {
+    "street": "450 7th St #7LLA",
+    "city": "Hoboken",
+    "state": "NJ",
+    "zip": "07030",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.5,
+    "count": 122
+  },
+  "categories": [
+    "GLP-1 Weight Loss",
+    "Medical Spa",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

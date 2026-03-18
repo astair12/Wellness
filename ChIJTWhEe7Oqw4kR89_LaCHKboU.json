@@ -1,0 +1,24 @@
+{
+  "name": "Woodhouse Spa - Montclair",
+  "website": "http://montclair.woodhousespas.com",
+  "address": {
+    "street": "56 S Park St",
+    "city": "Montclair",
+    "state": "NJ",
+    "zip": "07042",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.6,
+    "count": 713
+  },
+  "categories": [
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ROCK SPA CLUB",
+  "website": "http://rockspaclub.com",
+  "address": {
+    "street": "154 Valley St",
+    "city": "South Orange Village",
+    "state": "NJ",
+    "zip": "07079",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.6,
+    "count": 375
+  },
+  "categories": [
+    "Health & Wellness"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

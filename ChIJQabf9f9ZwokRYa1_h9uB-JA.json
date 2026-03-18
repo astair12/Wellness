@@ -1,0 +1,48 @@
+{
+  "name": "IV DRIPS",
+  "website": "https://ivdrips.com",
+  "address": {
+    "street": "224 Mulberry St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10012",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.4,
+    "count": 20
+  },
+  "categories": [
+    "IV Therapy",
+    "GLP-1 Weight Loss",
+    "Mental Health",
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [
+    {
+      "question": "How quickly can I get an IV?",
+      "answer": "Same-day appointments are often available, especially in major metro areas. Just book online or give us a call—we’ll do our best to accommodate your schedule."
+    },
+    {
+      "question": "Is this safe?",
+      "answer": "Yes. All of our treatments are administered by licensed medical professionals using sterile, medical-grade equipment and formulations. Your safety and comfort are our top priorities."
+    },
+    {
+      "question": "What if I’m not sure what I need?",
+      "answer": "No problem. Our team will guide you through a brief consultation to recommend the best drip for your goals—whether it’s energy, recovery, immunity, or hydration."
+    },
+    {
+      "question": "How long does it take?",
+      "answer": "Most appointments take 30–45 minutes from start to finish. You’ll be relaxed and refreshed before you know it."
+    },
+    {
+      "question": "Do you accept insurance?",
+      "answer": "IV drip treatments are unfortunately not covered by insurance. However, we offer flexible payment options and packages designed to make our services accessible. ¿Hablan español? ¡Sí! Contamos con personal que habla español. Llámenos y con gusto le atenderá un miembro de nuestro equipo en su idioma. Read more about why you should pick IVDRIPS ## Elevate Your Wellness with Personalized IV Therapy We"
+    }
+  ],
+  "source_file": "listing.md"
+}

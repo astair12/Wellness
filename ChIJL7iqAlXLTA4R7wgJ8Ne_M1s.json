@@ -1,0 +1,30 @@
+{
+  "name": "Peach IV",
+  "website": "http://peachiv.com",
+  "address": {
+    "street": "322 W 52nd St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10019",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 53
+  },
+  "categories": [
+    "IV Therapy",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [
+    {
+      "question": "What is IV therapy, and how does it work?",
+      "answer": "IV therapy delivers vitamins, minerals, and hydration directly into your bloodstream through and intravenous (IV) line. This bypasses the digestive system, allowing for faster and more effective absorption of nutrients, helping your body feel rejuvenated and restored almost immediately. ### What are the benefits of IV therapy? IV therapy offers a range of benefits, including improved hydration, bo"
+    }
+  ],
+  "source_file": "listing.md"
+}

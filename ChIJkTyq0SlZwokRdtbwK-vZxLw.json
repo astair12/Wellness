@@ -1,0 +1,24 @@
+{
+  "name": "Bathhouse Flatiron",
+  "website": "https://www.abathhouse.com/flatiron",
+  "address": {
+    "street": "14 W 22nd St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10010",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.4,
+    "count": 2302
+  },
+  "categories": [
+    "Health & Wellness"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

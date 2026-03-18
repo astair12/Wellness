@@ -1,0 +1,24 @@
+{
+  "name": "Crystal Springs Resort",
+  "website": "https://www.crystalgolfresort.com",
+  "address": {
+    "street": "1 Wild Turkey Way",
+    "city": "Hamburg",
+    "state": "NJ",
+    "zip": "07419",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.0,
+    "count": 2499
+  },
+  "categories": [
+    "Health & Wellness"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

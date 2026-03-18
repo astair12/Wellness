@@ -1,0 +1,1906 @@
+[
+  {
+    "name": "Clean Market",
+    "website": "https://cleanmarket.com",
+    "address": {
+      "street": "40 Bleecker St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10012",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.9,
+      "count": 197
+    },
+    "categories": [
+      "IV Therapy",
+      "Telehealth",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Peach IV",
+    "website": "https://peachiv.com",
+    "address": {
+      "street": "93 4th Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10003",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 27
+    },
+    "categories": [
+      "IV Therapy",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [
+      {
+        "question": "What is IV therapy, and how does it work?",
+        "answer": "IV therapy delivers vitamins, minerals, and hydration directly into your bloodstream through and intravenous (IV) line. This bypasses the digestive system, allowing for faster and more effective absorption of nutrients, helping your body feel rejuvenated and restored almost immediately. ### What are the benefits of IV therapy? IV therapy offers a range of benefits, including improved hydration, bo"
+      }
+    ],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "SwiftHealth — Mobile IV Therapy and Housecalls",
+    "website": "https://getswifthealth.com",
+    "address": {
+      "street": "78 Franklin St",
+      "city": "Englewood",
+      "state": "NJ",
+      "zip": "07631",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 131
+    },
+    "categories": [
+      "IV Therapy",
+      "In-Home Medical Care",
+      "Telehealth",
+      "At-Home Blood Draw",
+      "GLP-1 Weight Loss",
+      "Mental Health"
+    ],
+    "services": [
+      {
+        "name": "Hydration",
+        "description": "Feeling under the weather? Sluggish? Dehydrated? Offer your body a balanced boost of hydration and energy with a Rehydrating Drip guaranteed to deliver the electrolytes you need to feel your best and supercharge your immune system.",
+        "price": "$299"
+      },
+      {
+        "name": "Nausea Relief",
+        "description": "Feeling queasy? A bit uneasy? Get Settled can help alleviate nausea with a perfect cocktail of saline, electrolytes and Zofran. This effective blend of hydration with an antiemetic kick will have you feeling steady and ready for your day.",
+        "price": "$360"
+      },
+      {
+        "name": "Migraine Relief",
+        "description": "Headaches can be a real pain in the neck (and head…and jaw…and shoulders.) And a bad headache can be debilitating. Why wait for an over-the-counter pain reliever to kick in when you could instantly feel better with a targeted infusion straight to you",
+        "price": "$360"
+      },
+      {
+        "name": "Energy Boost",
+        "description": "Life can be demanding, often sapping our energy levels. Disrupted sleep patterns, extended work hours, traffic congestion, and jam-packed schedules can leave us feeling depleted. While reaching for an energy drink or a robust cup of coffee may seem l",
+        "price": "$380"
+      },
+      {
+        "name": "Immunity",
+        "description": "The leaves are falling, the weather is crisp, and everyone seems to be coughing and sneezing. It’s the inevitable cold and flu season rearing its ugly head. Don’t let it take you down! Boost your chances of staying healthy with a Immunity and Energy ",
+        "price": "$380"
+      },
+      {
+        "name": "Hangover",
+        "description": "If you’ve indulged in excessive alcohol consumption, you’re likely to wake up with a parched mouth, a throbbing headache, and depleted energy. In such moments, you can’t help but ponder if there’s a simpler method to alleviate hangover symptoms.",
+        "price": "$360"
+      },
+      {
+        "name": "Prenatal",
+        "description": "Oh baby do you feel ill. Stop hugging the toilet bowl and start enjoying your growing and glowing body! Morning sickness can cause dehydration and malnutrition, which is hard on both mother and baby. Mother’s Little Helper Prenatal Drip can help expe",
+        "price": "$350"
+      },
+      {
+        "name": "NAD+ Infusion",
+        "description": "Recharge your body at the cellular level with our NAD+ Drip. This infusion delivers fluids, electrolytes, and NAD+ directly into your bloodstream to boost energy, enhance mental clarity, and promote full-body rejuvenation.",
+        "price": "$799"
+      },
+      {
+        "name": "Myers Cocktail",
+        "description": "Feel great inside and out with the Myers Cocktail Drip—packed with essential vitamins to boost immunity, fight fatigue, and reduce inflammation. This time-tested therapy promotes cellular health, hydration, and overall wellness from within.",
+        "price": "$420"
+      },
+      {
+        "name": "Athletic Performance",
+        "description": "Ready? Set? Go! Athletic Performance Drip is a specialized boost of fluids and vitamins that will supercharge your athletic ability, boost your performance, maximize muscle strength and help with rest and recovery after your most grueling workouts.",
+        "price": "$375"
+      },
+      {
+        "name": "High Dose Vitamic C",
+        "description": "Support your immune system and fight inflammation with High-Dose Vitamin C. Delivered directly into your bloodstream, this antioxidant-rich infusion promotes healing, protects cells, and leaves you feeling refreshed, energized, and naturally resilien",
+        "price": "$360"
+      },
+      {
+        "name": "All Inclusive",
+        "description": "With our Complete All Inclusive Vitality Drip you are getting the nutrients your body craves to boost your daily vitamin regimen with 100% absorption into your bloodstream.",
+        "price": "$450"
+      },
+      {
+        "name": "Phosphatidylcholine",
+        "description": "Improve liver function, detoxification, and cognitive clarity with Phosphatidylcholine. This targeted IV therapy helps repair cell membranes and boosts brain health—infused directly into your bloodstream for maximum absorption and long-term cellular ",
+        "price": "$600"
+      },
+      {
+        "name": "Iron",
+        "description": "Feel stronger and more energized with our Iron Drip. This powerful infusion restores iron levels, improves oxygen flow, and relieves fatigue—delivered directly into your bloodstream for fast, effective absorption and long-lasting results.",
+        "price": "$740"
+      },
+      {
+        "name": "Flu Rescue",
+        "description": "Battling the flu can take a serious toll on your body. Flu Rescue IV Therapy offers powerful hydration and immune-supporting nutrients to help you feel stronger, recover faster, and get back to your routine with less downtime.",
+        "price": "$360"
+      }
+    ],
+    "service_areas": [],
+    "faqs": [
+      {
+        "question": "What Is Medically Supervised Weight Loss?",
+        "answer": "At Swift Health, medically supervised weight loss means you’re not navigating your health journey alone. Our program is guided by licensed healthcare professionals who provide clinical oversight, personalized support, and evidence-based treatment options to help you lose weight safely and effectively. Rather than relying on one-size-fits-all plans, we take a customized approach. Your provider eval"
+      },
+      {
+        "question": "How Does GLP-1 Therapy Work?",
+        "answer": "At Swift Health, GLP-1 therapy uses medications that mimic a natural hormone in your body called glucagon-like peptide-1 (GLP-1). These medications help regulate blood sugar levels, reduce appetite, and slow down how quickly food leaves your stomach. The result? You feel fuller longer, experience fewer cravings, and are better able to manage portion sizes. GLP-1 therapy isn’t just about the medica"
+      },
+      {
+        "question": "Who Are the Board-Certified Nurse Practitioners at Swift Health?",
+        "answer": "At Swift Health, our team is made up of board-certified, multi-state licensed nurse practitioners who bring extensive clinical experience to every patient interaction. They have managed thousands of cases involving GLP-1 therapy, including prescribing, dose adjustments, and regular follow-ups to monitor progress and ensure safety. Our nurse practitioners are committed to creating personalized trea"
+      },
+      {
+        "question": "How Is Clinical Monitoring Conducted at Swift Health?",
+        "answer": "At Swift Health, clinical monitoring is an ongoing process, not a one-time prescription. Our licensed providers conduct regular check-ins to track your progress, evaluate how well your medication is working, and address any side effects you may experience. These check-ins are virtual, and allow our team to make timely adjustments to your treatment plan. By continuously assessing your response and "
+      },
+      {
+        "question": "What Are the Benefits of Personalized Coaching at Swift Health?",
+        "answer": "Personalized coaching at Swift Health gives you dedicated guidance every step of your weight loss journey. Our coaches work with you to create strategies tailored specifically to your lifestyle, preferences, and goals. This approach helps you stay accountable, build healthy habits, and make sustainable changes over time. By adjusting plans based on real-time feedback and progress, personalized coa"
+      }
+    ],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Mobile IV Drip",
+    "website": "https://mobileivdrip.com",
+    "address": {
+      "street": "15w W 47th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10036",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 312
+    },
+    "categories": [
+      "IV Therapy",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [
+      {
+        "question": "What is Mobile IV Drip?",
+        "answer": "Mobile IV Drip is a mobile intravenous (IV) therapy service that provides hydration, nutrition, and vitamin infusion directly to your doorstep. Our team of licensed medical professionals will come to your desired location and administer the IV drip, which can help alleviate symptoms of dehydration, jet lag, hangovers, and more. Our goal is to help you feel your best, no matter where you are or wha"
+      },
+      {
+        "question": "How does this mobile IV therapy service work?",
+        "answer": "Our experienced team of registered nurses and paramedics bring IV hydration and vitamin therapies directly to your location, whether it’s your home, office, hotel room, or event space."
+      },
+      {
+        "question": "What kind of IV therapies do you offer?",
+        "answer": "We offer a range of IV vitamin and nutrient therapies tailored to boost energy, promote recovery, enhance beauty, and more."
+      },
+      {
+        "question": "Are the treatments safe?",
+        "answer": "Yes, our treatments are administered by licensed and experienced medical professionals under the guidance of a board-certified emergency medicine doctor."
+      },
+      {
+        "question": "How often can I receive IV therapy?",
+        "answer": "The frequency of treatments depends on your individual needs and the specific therapy you’re receiving. Many of our clients book treatments weekly, while others opt for monthly sessions or as needed."
+      }
+    ],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Restore Hyper Wellness",
+    "website": "https://www.restore.com/locations/ny-brooklyn-williamsburg-ny008",
+    "address": {
+      "street": "149 Kent Ave",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zip": "11249",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.9,
+      "count": 168
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [
+      {
+        "name": "Menus & Pricing",
+        "description": "Therapies IV Drips Skin Health Download App ## Studio Contact Info 149 Kent Avenue Brooklyn, NY 11249 ``` Monday-Friday: 9AM-7PM Saturday: 9AM-5PM Sunday: 11AM-5PM ``` +17187016424 frontdeskNY008@restore.com Book Now Call Us ## Personalized, Science-",
+        "price": "$220"
+      }
+    ],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "New Place Organic Day Spa | Head Spa,Couple Massage, Body Scrub",
+    "website": "http://www.newplaceorganicdayspa.com",
+    "address": {
+      "street": "649 Anderson Ave",
+      "city": "Cliffside Park",
+      "state": "NJ",
+      "zip": "07010",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.9,
+      "count": 473
+    },
+    "categories": [
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Enso Sauna Jersey City",
+    "website": "https://www.ensosauna.com",
+    "address": {
+      "street": "390 Central Ave",
+      "city": "Jersey City",
+      "state": "NJ",
+      "zip": "07307",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 101
+    },
+    "categories": [
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "IV Therapy and NAD+ NYC",
+    "website": "https://invitacryonyc.com",
+    "address": {
+      "street": "456 Broadway 2nd floor",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10013",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.4,
+      "count": 7
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Woodhouse Spa - Montclair",
+    "website": "http://montclair.woodhousespas.com",
+    "address": {
+      "street": "56 S Park St",
+      "city": "Montclair",
+      "state": "NJ",
+      "zip": "07042",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.6,
+      "count": 713
+    },
+    "categories": [
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Bodies & Faces Day Spa",
+    "website": "http://www.bodiesandfaces.com",
+    "address": {
+      "street": "80 Elmora Ave",
+      "city": "Elizabeth",
+      "state": "NJ",
+      "zip": "07202",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.8,
+      "count": 945
+    },
+    "categories": [
+      "GLP-1 Weight Loss"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Restore Hyper Wellness",
+    "website": "https://www.restore.com/locations/ny-new-york-chelsea-ny003",
+    "address": {
+      "street": "555 6th Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10011",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.9,
+      "count": 473
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [
+      {
+        "name": "Menus & Pricing",
+        "description": "Therapies IV Drips Skin Health Download App ## Studio Contact Info 555 6th Ave New York, NY 10011 ``` Monday-Friday: 10AM-8PM Saturday-Sunday: 10AM-5PM ``` +16463441350 frontdeskNY003@restore.com Book Now Call Us ## Personalized, Science-Backed Thera",
+        "price": "$250"
+      }
+    ],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "365 IV Drips",
+    "website": "https://365ivdrips.com",
+    "address": {
+      "street": "725 River Rd Suite #213",
+      "city": "Edgewater",
+      "state": "NJ",
+      "zip": "07020",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 48
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Medical Spa",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "SoJo Spa Club",
+    "website": "http://www.sojospaclub.com",
+    "address": {
+      "street": "660 River Rd",
+      "city": "Edgewater",
+      "state": "NJ",
+      "zip": "07020",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.5,
+      "count": 13459
+    },
+    "categories": [
+      "Medical Spa",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "iV Bars",
+    "website": "http://www.ivbars.com/edgewater",
+    "address": {
+      "street": "115 River Rd",
+      "city": "Edgewater",
+      "state": "NJ",
+      "zip": "07020",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.8,
+      "count": 50
+    },
+    "categories": [
+      "IV Therapy",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Peach IV",
+    "website": "http://peachiv.com",
+    "address": {
+      "street": "322 W 52nd St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10019",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 53
+    },
+    "categories": [
+      "IV Therapy",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [
+      {
+        "question": "What is IV therapy, and how does it work?",
+        "answer": "IV therapy delivers vitamins, minerals, and hydration directly into your bloodstream through and intravenous (IV) line. This bypasses the digestive system, allowing for faster and more effective absorption of nutrients, helping your body feel rejuvenated and restored almost immediately. ### What are the benefits of IV therapy? IV therapy offers a range of benefits, including improved hydration, bo"
+      }
+    ],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Radiance - Drip IV Hydration and Wellness",
+    "website": "https://radiance-drip.com",
+    "address": {
+      "street": "101 W Pleasant Ave",
+      "city": "Maywood",
+      "state": "NJ",
+      "zip": "07607",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": null,
+    "categories": [
+      "IV Therapy",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Hoboken Wellness Spa",
+    "website": "https://hobokenmassagespa.zoca.com",
+    "address": {
+      "street": "450 7th St #7LLA",
+      "city": "Hoboken",
+      "state": "NJ",
+      "zip": "07030",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.5,
+      "count": 122
+    },
+    "categories": [
+      "GLP-1 Weight Loss",
+      "Medical Spa",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Salvation Wellness",
+    "website": "https://salvationwellness.com",
+    "address": {
+      "street": "30 Provost St",
+      "city": "Jersey City",
+      "state": "NJ",
+      "zip": "07302",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.7,
+      "count": 444
+    },
+    "categories": [
+      "Medical Spa",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "NutriDrip",
+    "website": "http://www.nutridrip.com",
+    "address": {
+      "street": "250 Vesey St Suite 215",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10281",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.7,
+      "count": 3
+    },
+    "categories": [
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [
+      ": Below 135th St",
+      ": Williamsburg, Greenpoint, Downtown, North Park Slope Area",
+      ": Long Island City & Astoria",
+      ": Subject to Availability"
+    ],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Four Seasons Spa | Day spa, Sauna Couples massage Fort Lee NJ",
+    "website": "http://www.fourseasons7.com",
+    "address": {
+      "street": "2025 Lemoine Ave 4th floor",
+      "city": "Fort Lee",
+      "state": "NJ",
+      "zip": "07024",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.5,
+      "count": 60
+    },
+    "categories": [
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "LIFE*MOD",
+    "website": "http://www.lifemod.com",
+    "address": {
+      "street": "60 Christopher Columbus Dr",
+      "city": "Jersey City",
+      "state": "NJ",
+      "zip": "07302",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.5,
+      "count": 72
+    },
+    "categories": [
+      "GLP-1 Weight Loss",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Fresh IV Drips-Mobile IV Therapy NYC",
+    "website": "https://freshivdrips.com",
+    "address": {
+      "street": "134 Spring St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10012",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 122
+    },
+    "categories": [
+      "IV Therapy",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [
+      "* *"
+    ],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "om.life Wellness * Modern Recovery Spa",
+    "website": "https://www.om.life",
+    "address": {
+      "street": "18 Park View Ave Suite 2A",
+      "city": "Jersey City",
+      "state": "NJ",
+      "zip": "07302",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.8,
+      "count": 165
+    },
+    "categories": [
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "IV Drip Therapy",
+    "website": "https://rebalancenyc.com/revitadrip-iv-therapy",
+    "address": {
+      "street": "635 Madison Ave suite 1400MNL",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 10
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Medical Spa",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Reflections Spa",
+    "website": "https://www.crystalgolfresort.com/spa/reflections-spa",
+    "address": {
+      "street": "3 Wild Turkey Way",
+      "city": "Hamburg",
+      "state": "NJ",
+      "zip": "07419",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.5,
+      "count": 194
+    },
+    "categories": [
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Woodhouse Spa - Summit",
+    "website": "http://summit.woodhousespas.com",
+    "address": {
+      "street": "420 Springfield Ave",
+      "city": "Summit",
+      "state": "NJ",
+      "zip": "07901",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.8,
+      "count": 504
+    },
+    "categories": [
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Space Spa and Wellness",
+    "website": "http://thespacespa.com",
+    "address": {
+      "street": "681 Franklin Ave",
+      "city": "Nutley",
+      "state": "NJ",
+      "zip": "07110",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 170
+    },
+    "categories": [
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "IV Party - Mobile IV Therapy providing Wellness Drips directly to your location.",
+    "website": "https://embraceaging.janeapp.com",
+    "address": {
+      "street": "200 Sterling Blvd",
+      "city": "Englewood",
+      "state": "NJ",
+      "zip": "07631",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 25
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Medical Spa",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "LIFEDRIPS.IV",
+    "website": "https://www.lifedripsiv.com",
+    "address": {
+      "street": "60 Christopher Columbus Dr",
+      "city": "Jersey City",
+      "state": "NJ",
+      "zip": "07302",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 3.5,
+      "count": 11
+    },
+    "categories": [
+      "IV Therapy",
+      "At-Home Blood Draw",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Drip Alchemy NYC",
+    "website": "https://www.dripalchemynyc.com",
+    "address": {
+      "street": "5th floor In the same office as Fluid Water Therapy",
+      "city": "54 W 21st St Suite 510",
+      "state": "New",
+      "zip": "York",
+      "country": "NY 10010"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 83
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Medical Spa",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "InVita Wellness",
+    "website": "https://invitacryonyc.com",
+    "address": {
+      "street": "456 Broadway 2nd floor",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10013",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.4,
+      "count": 40
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Body Luxe Day Spa | Women's Only Spa",
+    "website": "https://bodyluxdayspa.com",
+    "address": {
+      "street": "225 McWhorter St",
+      "city": "Newark",
+      "state": "NJ",
+      "zip": "07105",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 117
+    },
+    "categories": [
+      "Medical Spa",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Clean Market",
+    "website": "https://cleanmarket.com",
+    "address": {
+      "street": "250 Vesey St 2nd floor",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10281",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.9,
+      "count": 204
+    },
+    "categories": [
+      "IV Therapy",
+      "Telehealth",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "IVX Health Infusion Center",
+    "website": "http://www.ivxhealth.com/locations/new-jersey/north-jersey/clifton",
+    "address": {
+      "street": "225 Allwood Rd Unit 8",
+      "city": "Clifton",
+      "state": "NJ",
+      "zip": "07012",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.8,
+      "count": 20
+    },
+    "categories": [
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Restore Hyper Wellness",
+    "website": "https://www.restore.com/locations/ny-new-york-upper-east-side-ny002",
+    "address": {
+      "street": "1191 3rd Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10021",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.9,
+      "count": 520
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [
+      {
+        "name": "Menus & Pricing",
+        "description": "Therapies IV Drips Skin Health Download App ## Studio Contact Info 1191 3rd Ave New York, NY 10021 ``` Monday-Friday: 10AM-8PM Saturday-Sunday: 10AM-5PM ``` +12129881880 frontdeskNY002@restore.com Book Now Call Us ## Personalized, Science-Backed Ther",
+        "price": "$250"
+      }
+    ],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "IV Elements",
+    "website": "https://ivelements.net",
+    "address": {
+      "street": "36 Newark St. Suite 402",
+      "city": "Hoboken",
+      "state": "NJ",
+      "zip": "07030",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.9,
+      "count": 484
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [
+      {
+        "name": "IV Vitamin Therapy Services in New Jersey, New York and Pennsylvania",
+        "description": "IV Elements is an excellent choice for mobile IV services in New Jersey, and now we’ve expanded our reach into New York City and Philadelphia! Whether you’re hoping to come into one of our convenient IV Elements drip lounges in Hoboken, Parsippany, o",
+        "price": "$149"
+      },
+      {
+        "name": "Mobile",
+        "description": "$289* More info ##### Migraine Relief Fight migraines, headaches and depression, while also enhancing your overall energy and focus levels with hydration. ###### Location",
+        "price": "$199"
+      }
+    ],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Island Spa & Sauna",
+    "website": "http://www.islandspasauna.com",
+    "address": {
+      "street": "1769 Lincoln Hwy",
+      "city": "Edison",
+      "state": "NJ",
+      "zip": "08817",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.4,
+      "count": 3542
+    },
+    "categories": [
+      "Health & Wellness"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "IV DRIPS",
+    "website": "https://ivdrips.com/manhattan-iv-therapy",
+    "address": {
+      "street": "980 E 12th St",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zip": "11230",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 529
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Next Health",
+    "website": "https://www.next-health.com/pages/locations-new-york-city",
+    "address": {
+      "street": "160 Madison Ave Entrance: The Parlor on 33rd Street Mezzanine Floor",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10016",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 1149
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Medical Spa",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Aura Head Spa | Montclair",
+    "website": "http://auraheadspanj.com",
+    "address": {
+      "street": "28 S Fullerton Ave",
+      "city": "Montclair",
+      "state": "NJ",
+      "zip": "07042",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.8,
+      "count": 656
+    },
+    "categories": [
+      "Mental Health"
+    ],
+    "services": [
+      {
+        "name": "A sensory journey for your scalp, mind & body.",
+        "description": "## HEAD SPA EXPERIENCES ``` Indulgence from scalp to soul. ``` Classic Head Spa (50 Min)",
+        "price": "$125"
+      }
+    ],
+    "service_areas": [],
+    "faqs": [
+      {
+        "question": "What is Head Spa ?",
+        "answer": "A head spa is a relaxing wellness experience that combines scalp massage, deep cleansing, and nourishing treatments to improve scalp health, boost circulation, and leave you feeling refreshed. ### A sensory journey for your scalp, mind & body. ## HEAD SPA EXPERIENCES ``` Indulgence from scalp to soul. ``` ![Classic Head Spa \\(50 Min\\)](http://auraheadspanj.com/) Classic Head Spa (50 Min) $125 serv"
+      }
+    ],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Bathhouse Flatiron",
+    "website": "https://www.abathhouse.com/flatiron",
+    "address": {
+      "street": "14 W 22nd St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10010",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.4,
+      "count": 2302
+    },
+    "categories": [
+      "Health & Wellness"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Himalayan Salt Cave Spa & Float",
+    "website": "https://www.himalayansaltcavespa.com",
+    "address": {
+      "street": "330 US-9",
+      "city": "Manalapan Township",
+      "state": "NJ",
+      "zip": "07726",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.8,
+      "count": 983
+    },
+    "categories": [
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Alivio Wellness",
+    "website": "https://aliviowellness.co",
+    "address": {
+      "street": "302 7th St",
+      "city": "Hoboken",
+      "state": "NJ",
+      "zip": "07030",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 47
+    },
+    "categories": [
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "King Spa & Sauna",
+    "website": "https://thekingspanj.com",
+    "address": {
+      "street": "321 Commercial Ave",
+      "city": "Palisades Park",
+      "state": "NJ",
+      "zip": "07650",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.1,
+      "count": 4448
+    },
+    "categories": [
+      "Health & Wellness"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "IV DRIPS",
+    "website": "https://ivdrips.com",
+    "address": {
+      "street": "224 Mulberry St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10012",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.4,
+      "count": 20
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [
+      {
+        "question": "How quickly can I get an IV?",
+        "answer": "Same-day appointments are often available, especially in major metro areas. Just book online or give us a call—we’ll do our best to accommodate your schedule."
+      },
+      {
+        "question": "Is this safe?",
+        "answer": "Yes. All of our treatments are administered by licensed medical professionals using sterile, medical-grade equipment and formulations. Your safety and comfort are our top priorities."
+      },
+      {
+        "question": "What if I’m not sure what I need?",
+        "answer": "No problem. Our team will guide you through a brief consultation to recommend the best drip for your goals—whether it’s energy, recovery, immunity, or hydration."
+      },
+      {
+        "question": "How long does it take?",
+        "answer": "Most appointments take 30–45 minutes from start to finish. You’ll be relaxed and refreshed before you know it."
+      },
+      {
+        "question": "Do you accept insurance?",
+        "answer": "IV drip treatments are unfortunately not covered by insurance. However, we offer flexible payment options and packages designed to make our services accessible. ¿Hablan español? ¡Sí! Contamos con personal que habla español. Llámenos y con gusto le atenderá un miembro de nuestro equipo en su idioma. Read more about why you should pick IVDRIPS ## Elevate Your Wellness with Personalized IV Therapy We"
+      }
+    ],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Vital IV - Ketamine Therapy & IV Infusions",
+    "website": "https://vitalivinfusion.com/hoboken-contact-us",
+    "address": {
+      "street": "80 River St",
+      "city": "Hoboken",
+      "state": "NJ",
+      "zip": "07030",
+      "country": "USA"
+    },
+    "phone": "(973) 755-0924",
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 8
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Complete Wellness Spas Jersey City",
+    "website": "https://www.completewellnessspas.com/pages/jersey-city",
+    "address": {
+      "street": "305 Grand St",
+      "city": "Jersey City",
+      "state": "NJ",
+      "zip": "07302",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 3.0,
+      "count": 1
+    },
+    "categories": [
+      "GLP-1 Weight Loss",
+      "Medical Spa"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Elements Spa",
+    "website": "https://www.crystalgolfresort.com/spa/elements-spa",
+    "address": {
+      "street": "1 Stonehill Dr",
+      "city": "Vernon Township",
+      "state": "NJ",
+      "zip": "07462",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.6,
+      "count": 180
+    },
+    "categories": [
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Spa Castle New York",
+    "website": "https://ny.spacastleusa.com",
+    "address": {
+      "street": "131-10 11th Ave",
+      "city": "College Point",
+      "state": "NY",
+      "zip": "11356",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.0,
+      "count": 7613
+    },
+    "categories": [
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Manhattan IV Therapy",
+    "website": "https://manhattanivtherapy.com",
+    "address": {
+      "street": "492 6th Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10011",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 294
+    },
+    "categories": [
+      "IV Therapy",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Best IV Drips- Mobile IV Therapy NYC",
+    "website": "https://bestivdrips.com",
+    "address": {
+      "street": "905 Madison Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10021",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 98
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "BRC Day Spa & Sauna Resort",
+    "website": "http://brc-spa.com",
+    "address": {
+      "street": "24-20 Broadway",
+      "city": "Fair Lawn",
+      "state": "NJ",
+      "zip": "07410",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.3,
+      "count": 1345
+    },
+    "categories": [
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "ROCK SPA CLUB",
+    "website": "http://rockspaclub.com",
+    "address": {
+      "street": "154 Valley St",
+      "city": "South Orange Village",
+      "state": "NJ",
+      "zip": "07079",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.6,
+      "count": 375
+    },
+    "categories": [
+      "Health & Wellness"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Wave Spa",
+    "website": "https://www.waveresort.com/wave-spa",
+    "address": {
+      "street": "110 Ocean Ave N",
+      "city": "Long Branch",
+      "state": "NJ",
+      "zip": "07740",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.6,
+      "count": 44
+    },
+    "categories": [
+      "GLP-1 Weight Loss",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [
+      {
+        "question": "Are refreshments available in the spa?",
+        "answer": "Yes, in the Relaxation Lounge we offer light refreshments including tea, fruit-infused water and trail mix. * #### Does Social Distancing apply at the spa? We have scheduled a certain number of guests for services at any given time, re-arranging furniture and possible marked areas in common areas. We request guests to schedule appointments ahead until we can accommodate walk-in appointments. Guest"
+      }
+    ],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "4Ever Young Med Spa & Wellness Center - Edgewater",
+    "website": "https://4everyoungantiaging.com/edgewater",
+    "address": {
+      "street": "11 Edgewater Towne Ctr unit 9c",
+      "city": "Edgewater",
+      "state": "NJ",
+      "zip": "07020",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.8,
+      "count": 226
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Medical Spa",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [
+      {
+        "question": "Do you want to continue?",
+        "answer": "Continue Cancel ![Sitescout Pixel](https://pixel.sitescout.com/iap/93ffacdfcd580c6d) ![Sitescout Clickserv](https://clickserv.sitescout.com/conv/7ae78e4139626e0c) ![](https://4everyoungantiaging.com/arvada/wp-content/uploads/sites/8/2026/03/march-pop-up-websites-2-crop.png) ![Close](https://4everyoungantiaging.com/edgewater/wp-content/plugins/popup-builder/public/img/theme_3/close.png) ![](https:/"
+      }
+    ],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Clean Market IV Drip Lounge at Equinox Domino",
+    "website": "https://www.cleanmarket.com",
+    "address": {
+      "street": "24 River St",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zip": "11249",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 17
+    },
+    "categories": [
+      "IV Therapy",
+      "Telehealth",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "AliveDrip - IV Therapy | Peptides | Longevity Medicine",
+    "website": "http://alivedrip.com",
+    "address": {
+      "street": "292 Bloomfield Ave Floor 1",
+      "city": "Montclair",
+      "state": "NJ",
+      "zip": "07042",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.8,
+      "count": 55
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "The Peninsula Spa & Wellness Center",
+    "website": "https://www.peninsula.com/en/new-york/wellness/luxury-hotel-spa-nyc",
+    "address": {
+      "street": "700 5th Ave Floor 22",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10019",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 5.0,
+      "count": 14
+    },
+    "categories": [
+      "Health & Wellness"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Restore Hyper Wellness",
+    "website": "http://www.restore.com/locations/nj-edgewater-nj021",
+    "address": {
+      "street": "905 River Rd unit 9b",
+      "city": "Edgewater",
+      "state": "NJ",
+      "zip": "07020",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.3,
+      "count": 79
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [
+      {
+        "name": "Menus & Pricing",
+        "description": "Therapies IV Drips Skin Health Download App ## Studio Contact Info 905 River Rd, Unit# 9B Edgewater, NJ 07020 ``` Monday-Thursday: 10AM-7PM Friday: 10AM-6PM Saturday: 9AM-5PM Sunday: 10AM-4PM ``` +12019407525 frontdeskNJ021@restore.com Book Now Call ",
+        "price": "$220"
+      }
+    ],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Restore Hyper Wellness",
+    "website": "http://www.restore.com/locations/ny-uws-76th-ny031",
+    "address": {
+      "street": "2148C Broadway",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10023",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.9,
+      "count": 347
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [
+      {
+        "name": "Menus & Pricing",
+        "description": "Therapies IV Drips Skin Health Download App ## Studio Contact Info 2148C Broadway New York, NY 10023 ``` Monday-Friday: 10AM-8PM Saturday-Sunday: 10AM-5PM ``` +16465902012 frontdeskNY031@restore.com Book Now Call Us ## Personalized, Science-Backed Th",
+        "price": "$250"
+      }
+    ],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "REVIV New York - IV Therapy | NAD+ | Glutathione | B12",
+    "website": "https://revivme.com",
+    "address": {
+      "street": "1140 Broadway Suite 402",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.9,
+      "count": 409
+    },
+    "categories": [
+      "IV Therapy",
+      "Mental Health"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Restore Hyper Wellness",
+    "website": "http://www.restore.com/locations/ny-brooklyn-park-slope-ny010",
+    "address": {
+      "street": "225 Flatbush Ave",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zip": "11217",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.7,
+      "count": 204
+    },
+    "categories": [
+      "IV Therapy",
+      "GLP-1 Weight Loss",
+      "Mental Health",
+      "Physical Therapy"
+    ],
+    "services": [
+      {
+        "name": "Menus & Pricing",
+        "description": "Therapies IV Drips Skin Health Download App ## Studio Contact Info 225 Flatbush Ave. Brooklyn, NY 11217 ``` Monday-Friday: 9AM-7PM Saturday: 9AM-5PM Sunday: 11AM-5PM ``` +17185590100 frontdeskNY010@restore.com Book Now Call Us ## Personalized, Scienc",
+        "price": "$220"
+      }
+    ],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "SOHA DAY SPA",
+    "website": "https://sohadayspa.com",
+    "address": {
+      "street": "480 Boulevard",
+      "city": "Garfield",
+      "state": "NJ",
+      "zip": "07026",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.6,
+      "count": 346
+    },
+    "categories": [
+      "Health & Wellness"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Crystal Springs Resort",
+    "website": "https://www.crystalgolfresort.com",
+    "address": {
+      "street": "1 Wild Turkey Way",
+      "city": "Hamburg",
+      "state": "NJ",
+      "zip": "07419",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.0,
+      "count": 2499
+    },
+    "categories": [
+      "Health & Wellness"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "Woodhouse Spa - Hoboken",
+    "website": "https://locations.woodhousespas.com/dir/nj/hoboken/225-river-st.",
+    "address": {
+      "street": "225 River St",
+      "city": "Hoboken",
+      "state": "NJ",
+      "zip": "07030",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.7,
+      "count": 298
+    },
+    "categories": [
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  },
+  {
+    "name": "On the Side Day Spa",
+    "website": "http://www.otsnj.com",
+    "address": {
+      "street": "740 South Ave W",
+      "city": "Westfield",
+      "state": "NJ",
+      "zip": "07090",
+      "country": "USA"
+    },
+    "phone": null,
+    "email": null,
+    "rating": {
+      "score": 4.8,
+      "count": 445
+    },
+    "categories": [
+      "Physical Therapy"
+    ],
+    "services": [],
+    "service_areas": [],
+    "faqs": [],
+    "source_file": "listing.md"
+  }
+]

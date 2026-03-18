@@ -1,0 +1,25 @@
+{
+  "name": "Spa Castle New York",
+  "website": "https://ny.spacastleusa.com",
+  "address": {
+    "street": "131-10 11th Ave",
+    "city": "College Point",
+    "state": "NY",
+    "zip": "11356",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.0,
+    "count": 7613
+  },
+  "categories": [
+    "Mental Health",
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

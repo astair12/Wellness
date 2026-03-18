@@ -1,0 +1,24 @@
+{
+  "name": "Alivio Wellness",
+  "website": "https://aliviowellness.co",
+  "address": {
+    "street": "302 7th St",
+    "city": "Hoboken",
+    "state": "NJ",
+    "zip": "07030",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 47
+  },
+  "categories": [
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

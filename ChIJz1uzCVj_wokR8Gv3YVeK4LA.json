@@ -1,0 +1,35 @@
+{
+  "name": "Aura Head Spa | Montclair",
+  "website": "http://auraheadspanj.com",
+  "address": {
+    "street": "28 S Fullerton Ave",
+    "city": "Montclair",
+    "state": "NJ",
+    "zip": "07042",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.8,
+    "count": 656
+  },
+  "categories": [
+    "Mental Health"
+  ],
+  "services": [
+    {
+      "name": "A sensory journey for your scalp, mind & body.",
+      "description": "## HEAD SPA EXPERIENCES ``` Indulgence from scalp to soul. ``` Classic Head Spa (50 Min)",
+      "price": "$125"
+    }
+  ],
+  "service_areas": [],
+  "faqs": [
+    {
+      "question": "What is Head Spa ?",
+      "answer": "A head spa is a relaxing wellness experience that combines scalp massage, deep cleansing, and nourishing treatments to improve scalp health, boost circulation, and leave you feeling refreshed. ### A sensory journey for your scalp, mind & body. ## HEAD SPA EXPERIENCES ``` Indulgence from scalp to soul. ``` ![Classic Head Spa \\(50 Min\\)](http://auraheadspanj.com/) Classic Head Spa (50 Min) $125 serv"
+    }
+  ],
+  "source_file": "listing.md"
+}

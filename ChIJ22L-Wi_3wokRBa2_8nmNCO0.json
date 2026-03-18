@@ -1,0 +1,26 @@
+{
+  "name": "iV Bars",
+  "website": "http://www.ivbars.com/edgewater",
+  "address": {
+    "street": "115 River Rd",
+    "city": "Edgewater",
+    "state": "NJ",
+    "zip": "07020",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.8,
+    "count": 50
+  },
+  "categories": [
+    "IV Therapy",
+    "Mental Health",
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

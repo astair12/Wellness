@@ -1,0 +1,25 @@
+{
+  "name": "Complete Wellness Spas Jersey City",
+  "website": "https://www.completewellnessspas.com/pages/jersey-city",
+  "address": {
+    "street": "305 Grand St",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07302",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 3.0,
+    "count": 1
+  },
+  "categories": [
+    "GLP-1 Weight Loss",
+    "Medical Spa"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Clean Market",
+  "website": "https://cleanmarket.com",
+  "address": {
+    "street": "250 Vesey St 2nd floor",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10281",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.9,
+    "count": 204
+  },
+  "categories": [
+    "IV Therapy",
+    "Telehealth",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

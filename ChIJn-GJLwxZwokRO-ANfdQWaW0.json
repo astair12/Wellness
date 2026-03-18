@@ -1,0 +1,33 @@
+{
+  "name": "Restore Hyper Wellness",
+  "website": "http://www.restore.com/locations/ny-uws-76th-ny031",
+  "address": {
+    "street": "2148C Broadway",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10023",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.9,
+    "count": 347
+  },
+  "categories": [
+    "IV Therapy",
+    "GLP-1 Weight Loss",
+    "Mental Health",
+    "Physical Therapy"
+  ],
+  "services": [
+    {
+      "name": "Menus & Pricing",
+      "description": "Therapies IV Drips Skin Health Download App ## Studio Contact Info 2148C Broadway New York, NY 10023 ``` Monday-Friday: 10AM-8PM Saturday-Sunday: 10AM-5PM ``` +16465902012 frontdeskNY031@restore.com Book Now Call Us ## Personalized, Science-Backed Th",
+      "price": "$250"
+    }
+  ],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

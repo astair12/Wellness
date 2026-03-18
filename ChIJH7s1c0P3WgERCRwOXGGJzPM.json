@@ -1,0 +1,47 @@
+{
+  "name": "Mobile IV Drip",
+  "website": "https://mobileivdrip.com",
+  "address": {
+    "street": "15w W 47th St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10036",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 312
+  },
+  "categories": [
+    "IV Therapy",
+    "Mental Health",
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [
+    {
+      "question": "What is Mobile IV Drip?",
+      "answer": "Mobile IV Drip is a mobile intravenous (IV) therapy service that provides hydration, nutrition, and vitamin infusion directly to your doorstep. Our team of licensed medical professionals will come to your desired location and administer the IV drip, which can help alleviate symptoms of dehydration, jet lag, hangovers, and more. Our goal is to help you feel your best, no matter where you are or wha"
+    },
+    {
+      "question": "How does this mobile IV therapy service work?",
+      "answer": "Our experienced team of registered nurses and paramedics bring IV hydration and vitamin therapies directly to your location, whether it’s your home, office, hotel room, or event space."
+    },
+    {
+      "question": "What kind of IV therapies do you offer?",
+      "answer": "We offer a range of IV vitamin and nutrient therapies tailored to boost energy, promote recovery, enhance beauty, and more."
+    },
+    {
+      "question": "Are the treatments safe?",
+      "answer": "Yes, our treatments are administered by licensed and experienced medical professionals under the guidance of a board-certified emergency medicine doctor."
+    },
+    {
+      "question": "How often can I receive IV therapy?",
+      "answer": "The frequency of treatments depends on your individual needs and the specific therapy you’re receiving. Many of our clients book treatments weekly, while others opt for monthly sessions or as needed."
+    }
+  ],
+  "source_file": "listing.md"
+}

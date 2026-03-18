@@ -1,0 +1,24 @@
+{
+  "name": "Woodhouse Spa - Summit",
+  "website": "http://summit.woodhousespas.com",
+  "address": {
+    "street": "420 Springfield Ave",
+    "city": "Summit",
+    "state": "NJ",
+    "zip": "07901",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.8,
+    "count": 504
+  },
+  "categories": [
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

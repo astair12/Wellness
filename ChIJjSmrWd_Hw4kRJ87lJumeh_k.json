@@ -1,0 +1,24 @@
+{
+  "name": "Island Spa & Sauna",
+  "website": "http://www.islandspasauna.com",
+  "address": {
+    "street": "1769 Lincoln Hwy",
+    "city": "Edison",
+    "state": "NJ",
+    "zip": "08817",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.4,
+    "count": 3542
+  },
+  "categories": [
+    "Health & Wellness"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

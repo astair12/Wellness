@@ -1,0 +1,27 @@
+{
+  "name": "Drip Alchemy NYC",
+  "website": "https://www.dripalchemynyc.com",
+  "address": {
+    "street": "5th floor In the same office as Fluid Water Therapy",
+    "city": "54 W 21st St Suite 510",
+    "state": "New",
+    "zip": "York",
+    "country": "NY 10010"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 83
+  },
+  "categories": [
+    "IV Therapy",
+    "GLP-1 Weight Loss",
+    "Medical Spa",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

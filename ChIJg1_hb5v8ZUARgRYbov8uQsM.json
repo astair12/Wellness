@@ -1,0 +1,25 @@
+{
+  "name": "Salvation Wellness",
+  "website": "https://salvationwellness.com",
+  "address": {
+    "street": "30 Provost St",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07302",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.7,
+    "count": 444
+  },
+  "categories": [
+    "Medical Spa",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

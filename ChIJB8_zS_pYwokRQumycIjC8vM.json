@@ -1,0 +1,24 @@
+{
+  "name": "The Peninsula Spa & Wellness Center",
+  "website": "https://www.peninsula.com/en/new-york/wellness/luxury-hotel-spa-nyc",
+  "address": {
+    "street": "700 5th Ave Floor 22",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10019",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 14
+  },
+  "categories": [
+    "Health & Wellness"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

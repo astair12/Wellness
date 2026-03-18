@@ -1,0 +1,26 @@
+{
+  "name": "LIFEDRIPS.IV",
+  "website": "https://www.lifedripsiv.com",
+  "address": {
+    "street": "60 Christopher Columbus Dr",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07302",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 3.5,
+    "count": 11
+  },
+  "categories": [
+    "IV Therapy",
+    "At-Home Blood Draw",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

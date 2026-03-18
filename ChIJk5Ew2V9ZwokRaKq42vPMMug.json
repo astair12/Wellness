@@ -1,0 +1,28 @@
+{
+  "name": "IV Drip Therapy",
+  "website": "https://rebalancenyc.com/revitadrip-iv-therapy",
+  "address": {
+    "street": "635 Madison Ave suite 1400MNL",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10001",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 10
+  },
+  "categories": [
+    "IV Therapy",
+    "GLP-1 Weight Loss",
+    "Medical Spa",
+    "Mental Health",
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

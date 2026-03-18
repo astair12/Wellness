@@ -1,0 +1,24 @@
+{
+  "name": "IVX Health Infusion Center",
+  "website": "http://www.ivxhealth.com/locations/new-jersey/north-jersey/clifton",
+  "address": {
+    "street": "225 Allwood Rd Unit 8",
+    "city": "Clifton",
+    "state": "NJ",
+    "zip": "07012",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.8,
+    "count": 20
+  },
+  "categories": [
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

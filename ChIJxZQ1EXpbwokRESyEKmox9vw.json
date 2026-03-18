@@ -1,0 +1,29 @@
+{
+  "name": "NutriDrip",
+  "website": "http://www.nutridrip.com",
+  "address": {
+    "street": "250 Vesey St Suite 215",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10281",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.7,
+    "count": 3
+  },
+  "categories": [
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [
+    ": Below 135th St",
+    ": Williamsburg, Greenpoint, Downtown, North Park Slope Area",
+    ": Long Island City & Astoria",
+    ": Subject to Availability"
+  ],
+  "faqs": [],
+  "source_file": "listing.md"
+}

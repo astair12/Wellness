@@ -1,0 +1,24 @@
+{
+  "name": "Bodies & Faces Day Spa",
+  "website": "http://www.bodiesandfaces.com",
+  "address": {
+    "street": "80 Elmora Ave",
+    "city": "Elizabeth",
+    "state": "NJ",
+    "zip": "07202",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.8,
+    "count": 945
+  },
+  "categories": [
+    "GLP-1 Weight Loss"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

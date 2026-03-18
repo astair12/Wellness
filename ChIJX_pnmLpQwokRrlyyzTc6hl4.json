@@ -1,0 +1,24 @@
+{
+  "name": "om.life Wellness * Modern Recovery Spa",
+  "website": "https://www.om.life",
+  "address": {
+    "street": "18 Park View Ave Suite 2A",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07302",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.8,
+    "count": 165
+  },
+  "categories": [
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

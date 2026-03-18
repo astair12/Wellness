@@ -1,0 +1,24 @@
+{
+  "name": "On the Side Day Spa",
+  "website": "http://www.otsnj.com",
+  "address": {
+    "street": "740 South Ave W",
+    "city": "Westfield",
+    "state": "NJ",
+    "zip": "07090",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.8,
+    "count": 445
+  },
+  "categories": [
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

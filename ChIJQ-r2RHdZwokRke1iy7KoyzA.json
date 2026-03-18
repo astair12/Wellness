@@ -1,0 +1,26 @@
+{
+  "name": "Clean Market IV Drip Lounge at Equinox Domino",
+  "website": "https://www.cleanmarket.com",
+  "address": {
+    "street": "24 River St",
+    "city": "Brooklyn",
+    "state": "NY",
+    "zip": "11249",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 17
+  },
+  "categories": [
+    "IV Therapy",
+    "Telehealth",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

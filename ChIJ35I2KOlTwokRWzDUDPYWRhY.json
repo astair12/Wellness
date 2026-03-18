@@ -1,0 +1,25 @@
+{
+  "name": "Body Luxe Day Spa | Women's Only Spa",
+  "website": "https://bodyluxdayspa.com",
+  "address": {
+    "street": "225 McWhorter St",
+    "city": "Newark",
+    "state": "NJ",
+    "zip": "07105",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 117
+  },
+  "categories": [
+    "Medical Spa",
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

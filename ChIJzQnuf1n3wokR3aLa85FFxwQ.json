@@ -1,0 +1,24 @@
+{
+  "name": "New Place Organic Day Spa | Head Spa,Couple Massage, Body Scrub",
+  "website": "http://www.newplaceorganicdayspa.com",
+  "address": {
+    "street": "649 Anderson Ave",
+    "city": "Cliffside Park",
+    "state": "NJ",
+    "zip": "07010",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.9,
+    "count": 473
+  },
+  "categories": [
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

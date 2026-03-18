@@ -1,0 +1,30 @@
+{
+  "name": "Wave Spa",
+  "website": "https://www.waveresort.com/wave-spa",
+  "address": {
+    "street": "110 Ocean Ave N",
+    "city": "Long Branch",
+    "state": "NJ",
+    "zip": "07740",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.6,
+    "count": 44
+  },
+  "categories": [
+    "GLP-1 Weight Loss",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [
+    {
+      "question": "Are refreshments available in the spa?",
+      "answer": "Yes, in the Relaxation Lounge we offer light refreshments including tea, fruit-infused water and trail mix. * #### Does Social Distancing apply at the spa? We have scheduled a certain number of guests for services at any given time, re-arranging furniture and possible marked areas in common areas. We request guests to schedule appointments ahead until we can accommodate walk-in appointments. Guest"
+    }
+  ],
+  "source_file": "listing.md"
+}

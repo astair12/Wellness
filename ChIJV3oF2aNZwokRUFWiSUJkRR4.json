@@ -1,0 +1,25 @@
+{
+  "name": "REVIV New York - IV Therapy | NAD+ | Glutathione | B12",
+  "website": "https://revivme.com",
+  "address": {
+    "street": "1140 Broadway Suite 402",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10001",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.9,
+    "count": 409
+  },
+  "categories": [
+    "IV Therapy",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

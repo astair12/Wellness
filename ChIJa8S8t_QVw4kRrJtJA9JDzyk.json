@@ -1,0 +1,24 @@
+{
+  "name": "Elements Spa",
+  "website": "https://www.crystalgolfresort.com/spa/elements-spa",
+  "address": {
+    "street": "1 Stonehill Dr",
+    "city": "Vernon Township",
+    "state": "NJ",
+    "zip": "07462",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.6,
+    "count": 180
+  },
+  "categories": [
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

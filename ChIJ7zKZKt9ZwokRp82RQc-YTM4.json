@@ -1,0 +1,27 @@
+{
+  "name": "Fresh IV Drips-Mobile IV Therapy NYC",
+  "website": "https://freshivdrips.com",
+  "address": {
+    "street": "134 Spring St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10012",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 122
+  },
+  "categories": [
+    "IV Therapy",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [
+    "* *"
+  ],
+  "faqs": [],
+  "source_file": "listing.md"
+}

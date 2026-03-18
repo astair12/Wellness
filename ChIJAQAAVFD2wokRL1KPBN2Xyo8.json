@@ -1,0 +1,33 @@
+{
+  "name": "Restore Hyper Wellness",
+  "website": "http://www.restore.com/locations/nj-edgewater-nj021",
+  "address": {
+    "street": "905 River Rd unit 9b",
+    "city": "Edgewater",
+    "state": "NJ",
+    "zip": "07020",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.3,
+    "count": 79
+  },
+  "categories": [
+    "IV Therapy",
+    "GLP-1 Weight Loss",
+    "Mental Health",
+    "Physical Therapy"
+  ],
+  "services": [
+    {
+      "name": "Menus & Pricing",
+      "description": "Therapies IV Drips Skin Health Download App ## Studio Contact Info 905 River Rd, Unit# 9B Edgewater, NJ 07020 ``` Monday-Thursday: 10AM-7PM Friday: 10AM-6PM Saturday: 9AM-5PM Sunday: 10AM-4PM ``` +12019407525 frontdeskNJ021@restore.com Book Now Call ",
+      "price": "$220"
+    }
+  ],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

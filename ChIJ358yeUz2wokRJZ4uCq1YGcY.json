@@ -1,0 +1,25 @@
+{
+  "name": "SoJo Spa Club",
+  "website": "http://www.sojospaclub.com",
+  "address": {
+    "street": "660 River Rd",
+    "city": "Edgewater",
+    "state": "NJ",
+    "zip": "07020",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.5,
+    "count": 13459
+  },
+  "categories": [
+    "Medical Spa",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

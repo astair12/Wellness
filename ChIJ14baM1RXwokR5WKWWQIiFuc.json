@@ -1,0 +1,25 @@
+{
+  "name": "LIFE*MOD",
+  "website": "http://www.lifemod.com",
+  "address": {
+    "street": "60 Christopher Columbus Dr",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07302",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.5,
+    "count": 72
+  },
+  "categories": [
+    "GLP-1 Weight Loss",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

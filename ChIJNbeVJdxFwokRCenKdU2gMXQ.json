@@ -1,0 +1,27 @@
+{
+  "name": "IV DRIPS",
+  "website": "https://ivdrips.com/manhattan-iv-therapy",
+  "address": {
+    "street": "980 E 12th St",
+    "city": "Brooklyn",
+    "state": "NY",
+    "zip": "11230",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 529
+  },
+  "categories": [
+    "IV Therapy",
+    "GLP-1 Weight Loss",
+    "Mental Health",
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

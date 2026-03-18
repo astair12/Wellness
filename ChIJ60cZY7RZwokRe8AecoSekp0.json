@@ -1,0 +1,33 @@
+{
+  "name": "Restore Hyper Wellness",
+  "website": "https://www.restore.com/locations/ny-brooklyn-williamsburg-ny008",
+  "address": {
+    "street": "149 Kent Ave",
+    "city": "Brooklyn",
+    "state": "NY",
+    "zip": "11249",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.9,
+    "count": 168
+  },
+  "categories": [
+    "IV Therapy",
+    "GLP-1 Weight Loss",
+    "Mental Health",
+    "Physical Therapy"
+  ],
+  "services": [
+    {
+      "name": "Menus & Pricing",
+      "description": "Therapies IV Drips Skin Health Download App ## Studio Contact Info 149 Kent Avenue Brooklyn, NY 11249 ``` Monday-Friday: 9AM-7PM Saturday: 9AM-5PM Sunday: 11AM-5PM ``` +17187016424 frontdeskNY008@restore.com Book Now Call Us ## Personalized, Science-",
+      "price": "$220"
+    }
+  ],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

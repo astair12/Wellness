@@ -1,0 +1,25 @@
+{
+  "name": "Reflections Spa",
+  "website": "https://www.crystalgolfresort.com/spa/reflections-spa",
+  "address": {
+    "street": "3 Wild Turkey Way",
+    "city": "Hamburg",
+    "state": "NJ",
+    "zip": "07419",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.5,
+    "count": 194
+  },
+  "categories": [
+    "Mental Health",
+    "Physical Therapy"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Vital IV - Ketamine Therapy & IV Infusions",
+  "website": "https://vitalivinfusion.com/hoboken-contact-us",
+  "address": {
+    "street": "80 River St",
+    "city": "Hoboken",
+    "state": "NJ",
+    "zip": "07030",
+    "country": "USA"
+  },
+  "phone": "(973) 755-0924",
+  "email": null,
+  "rating": {
+    "score": 5.0,
+    "count": 8
+  },
+  "categories": [
+    "IV Therapy",
+    "GLP-1 Weight Loss",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

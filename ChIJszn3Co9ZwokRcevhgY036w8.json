@@ -1,0 +1,26 @@
+{
+  "name": "InVita Wellness",
+  "website": "https://invitacryonyc.com",
+  "address": {
+    "street": "456 Broadway 2nd floor",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10013",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.4,
+    "count": 40
+  },
+  "categories": [
+    "IV Therapy",
+    "GLP-1 Weight Loss",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}

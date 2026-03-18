@@ -1,0 +1,26 @@
+{
+  "name": "Clean Market",
+  "website": "https://cleanmarket.com",
+  "address": {
+    "street": "40 Bleecker St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10012",
+    "country": "USA"
+  },
+  "phone": null,
+  "email": null,
+  "rating": {
+    "score": 4.9,
+    "count": 197
+  },
+  "categories": [
+    "IV Therapy",
+    "Telehealth",
+    "Mental Health"
+  ],
+  "services": [],
+  "service_areas": [],
+  "faqs": [],
+  "source_file": "listing.md"
+}
